@@ -1,0 +1,3 @@
+- Monolithic보다 더 유연성 있는 구조와 패턴 적용(Scale-out 고려)
+- MSA와 관련된 Test
+- CQRS
